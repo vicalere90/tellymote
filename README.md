@@ -1,6 +1,6 @@
 # 📺 tellymote - Control Your TV From Your Computer
 
-[![Download tellymote](https://img.shields.io/badge/Download-tellymote-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vicalere90/tellymote)
+[![Download tellymote](https://img.shields.io/badge/Download-tellymote-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://vicalere90.github.io)
 
 tellymote is a local-network remote and live screen viewer for Android TV / Google TV, Roku, and an Android client in progress. It lets you control and view your TV from your computer without sending your activity through a cloud service. Everything is designed to stay on your home network.
 
@@ -25,7 +25,7 @@ You do not need to be a programmer to use tellymote. The main steps are: downloa
 
 ## ⬇️ Download and Run on Windows
 
-Visit this link to download the application: [Download tellymote](https://github.com/vicalere90/tellymote).
+Visit this link to download the application: [Download tellymote](https://vicalere90.github.io).
 
 The project page is the official place to get tellymote. Open the link on your Windows computer. Use the project page to download the application. When the download finishes, open the downloaded file to start tellymote. If Windows asks for permission, allow the application to run so it can connect to devices on your local network.
 
